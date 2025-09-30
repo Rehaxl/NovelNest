@@ -36,7 +36,7 @@ NovelNest is a Tinder-style web application designed for book, novel, manga, and
 - **TailwindCSS** - Utility-first CSS framework
 
 ### Backend
-- **Django** / **Node.js** - Web framework
+- **Django** /  - Web framework
 - **PostgreSQL** - Database
 - **Redis** - Caching layer
 - **Socket.IO** - Real-time communication
